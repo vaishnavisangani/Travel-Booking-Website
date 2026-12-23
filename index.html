@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo - Explore The World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">TravelGo</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#bookings">My Bookings</a></li>
+            </ul>
+
+            <a href="#packages" class="nav-btn">Explore Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Explore The World With Us</h1>
+            <p>Discover beautiful destinations and make unforgettable memories.</p>
+
+            <form class="search-form" id="searchForm">
+                <input type="text" id="searchDestination"
+                    placeholder="Where do you want to go?" required>
+
+                <input type="date" id="searchDate" required>
+
+                <button type="submit">Search Trips</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="section" id="destinations">
+        <h2>Popular Destinations</h2>
+        <p class="section-description">Explore some of our most popular travel destinations.</p>
+
+        <div class="destination-container">
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600" alt="Goa">
+                <h3>Goa</h3>
+                <p>Beautiful beaches and amazing nightlife.</p>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600" alt="Manali">
+                <h3>Manali</h3>
+                <p>Enjoy mountains and beautiful snowfall.</p>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+                <h3>Dubai</h3>
+                <p>Experience luxury and modern attractions.</p>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=600" alt="Kashmir">
+                <h3>Kashmir</h3>
+                <p>Discover paradise surrounded by nature.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Travel Packages -->
+    <section class="section packages-section" id="packages">
+        <h2>Our Travel Packages</h2>
+        <p class="section-description">Choose the perfect package for your next adventure.</p>
+
+        <div class="package-container">
+
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600" alt="Goa Package">
+                <div class="package-info">
+                    <h3>Goa Holiday</h3>
+                    <p>3 Days / 2 Nights</p>
+                    <h4>₹5,999 / person</h4>
+                    <button class="book-btn" onclick="openBooking('Goa', 5999)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600" alt="Manali Package">
+                <div class="package-info">
+                    <h3>Manali Adventure</h3>
+                    <p>5 Days / 4 Nights</p>
+                    <h4>₹9,999 / person</h4>
+                    <button class="book-btn" onclick="openBooking('Manali', 9999)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai Package">
+                <div class="package-info">
+                    <h3>Dubai Tour</h3>
+                    <p>4 Days / 3 Nights</p>
+                    <h4>₹24,999 / person</h4>
+                    <button class="book-btn" onclick="openBooking('Dubai', 24999)">Book Now</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking-section" id="booking">
+        <h2>Book Your Trip</h2>
+        <p class="section-description">Fill in your details to reserve your travel package.</p>
+
+        <form id="bookingForm" class="booking-form">
+
+            <input type="text" id="customerName"
+                placeholder="Enter your full name" required>
+
+            <input type="email" id="customerEmail"
+                placeholder="Enter your email" required>
+
+            <select id="bookingDestination" required>
+                <option value="">Select Destination</option>
+                <option value="Goa">Goa</option>
+                <option value="Manali">Manali</option>
+                <option value="Dubai">Dubai</option>
+                <option value="Kashmir">Kashmir</option>
+            </select>
+
+            <input type="date" id="travelDate" required>
+
+            <input type="number" id="travellers"
+                placeholder="Number of Travellers" min="1" required>
+
+            <p id="totalPrice">Total Price: ₹0</p>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+    </section>
+
+    <!-- My Bookings Section -->
+    <section class="section" id="bookings">
+        <h2>My Bookings</h2>
+        <p class="section-description">Manage and view your travel reservations.</p>
+
+        <div id="bookingList" class="booking-list">
+            <p>No bookings available yet.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>TravelGo</h2>
+        <p>Your journey begins with us. Explore more, travel more!</p>
+        <p>© 2026 TravelGo. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
